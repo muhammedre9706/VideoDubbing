@@ -1,0 +1,10 @@
+﻿faster-whisper
+transformers[sentencepiece]
+edge-tts
+moviepy
+pydub
+rich
+tqdm
+soundfile
+numpy
+python-dotenv

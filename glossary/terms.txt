@@ -1,0 +1,6 @@
+asynchronous -> async
+initialization -> init
+configuration -> config
+application programming interface -> API
+artificial intelligence -> AI
+
